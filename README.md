@@ -28,7 +28,7 @@ below, when published).
    (More info > Run anyway).
 
 SHA-256 of the zip of version 0.1.0:
-`8836d6f24dc0b930d272c97f8a27e2ad75f4ed893c379af692d5db5925b4e908`
+`29a23c089d54b22a248d137dc15b39c8dda978f4b1e67149f201c3eb905ea2b2`
 
 ## Usage
 
