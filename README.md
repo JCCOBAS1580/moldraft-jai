@@ -57,6 +57,10 @@ each coupling, the atom numbers, the published value, its source (DOI) and the o
   [ReShiki](https://github.com/Ameyanagi/reshiki).
 - The licences of the other components (Qt, RDKit, Python and others) are in the zip, and open from
   About MolDraft > Third-party licences. Qt is used under the LGPL.
+  ## Data and examples
+
+- `data/`: samples of the measured signs and of the isomer pairs used in the article, with out-of-fold predictions (CC BY-NC 4.0). The complete tables are available from the author upon reasonable request.
+- `examples/`: 20 compound–solvent examples with the expected output of the predictor, and `check_examples.py`, which compares an installation of MolDraft with them.
 
 ## How to cite
 
